@@ -1,0 +1,11 @@
+﻿  main.cpp
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(40,48): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(40,42): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(47,48): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(47,42): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(65,59): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(65,48): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(65,42): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(65,36): warning C4244: "argument": konwersja z "float" do "int", możliwa utrata danych
+C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\programowanie\main.cpp(77,15): warning C4244: "argument": konwersja z "time_t" do "unsigned int", możliwa utrata danych
+  programowanie.vcxproj -> C:\Users\szaan\OneDrive\Desktop\programowanie\programowanie\x64\Debug\programowanie.exe
